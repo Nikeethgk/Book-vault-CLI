@@ -7,6 +7,12 @@ A lightweight Python ETL utility that fetches book metadata from the Open Librar
 - **Idempotent Storage**: Uses composite `UNIQUE(title, author)` constraints so repeated runs won't duplicate entries.
 - **Graceful Fallback**: Displays locally cached SQLite records if the network or API is unreachable.
 
+   book-vault-cli/
+├── database.py      # Handles SQLite schema, deduplication, and queries
+├── api_client.py    # Fetches & normalizes JSON book data from Open Library
+├── main.py          # CLI entry point tying API + DB + formatted display together
+└── README.md        # Clean documentation for your GitHub repo
+
 ## Usage
 
 Run with default search parameters:
