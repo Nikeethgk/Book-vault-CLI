@@ -1,0 +1,5 @@
+book-vault-cli/
+├── database.py      # Handles SQLite schema, deduplication, and queries
+├── api_client.py    # Fetches & normalizes JSON book data from Open Library
+├── main.py          # CLI entry point tying API + DB + formatted display together
+└── README.md        # Clean documentation for your GitHub repo
